@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaBank - Accounts</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body class="accounts-page">
+
+    <section class="side-bar">
+        <div class="logo">
+            <div class="logo-icon">
+                <span><i class="fa-solid fa-gem"></i></span>
+            </div>
+            <div class="logo-texts">
+                <h3>NexaBank<br><i>BANK SMARTER LIVE BETTER</i></h3>
+            </div>
+        </div>
+        <div class="page-list">
+            <a href="dashboard.html"><i class="fa-regular fa-house"></i> Dashboard</a>
+            <div class="blue-page">
+                <a href="accounts.html"><i class="fa-solid fa-circle-user"></i> Accounts</a>
+            </div>
+            <a href="transactions.html"><i class="fa-solid fa-left-right"></i> Transactions</a>
+            <a href="transfermoney.html"><i class="fa-solid fa-location-arrow"></i> Transfer Money</a>
+            <a href="payments.html"><i class="fa-solid fa-money-bill"></i> Payments</a>
+            <a href="cards.html"><i class="fa-solid fa-credit-card"></i> Cards</a>
+            <a href="loans.html"><i class="fa-solid fa-film"></i> Loans</a>
+            <a href="investments.html"><i class="fa-solid fa-hand-holding-dollar"></i> Investments</a>
+            <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+
+            <div class="last-list">
+                <a href="login.html"> <i class="fa-solid fa-arrow-right-from-bracket"></i> Log Out</a>
+            </div>
+        </div>
+    </section>
+    <main class="accounts-main">
+        <header class="top-bar">
+
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" placeholder="Search for transactions, services, and more...">
+            </div>
+
+
+            <div class="top-bar-right">
+
+
+                <button class="notification-btn" aria-label="Notifications">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+
+                <div class="profile">
+                    <div class="profile-avatar">A</div>
+
+                    <div class="profile-info">
+                        <h4>Personal Account</h4>
+                        <p>Account Holder</p>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+
+            </div>
+        </header>
+        <div class="accounts-content">
+            <div class="accounts-heading">
+                <div>
+                    <h1>My Accounts</h1>
+                    <p>View balances, manage accounts, and review account information.</p>
+                </div>
+
+                <span class="open-account">
+                    <a href="#"><i class="fa-solid fa-plus"></i> Open New Account</a>
+                </span>
+            </div>
+            <div class="accounts-cards">
+                <div class="accounts-card zz">
+                    <div class="accounts-top">
+                        <div class="card-icon blue-accounts-icon">
+                            <i class="fa-solid fa-square"></i>
+                        </div>
+                        <span>PRIMARY</span>
+                    </div>
+                    <p>Current Account</p>
+                    <strong>&#8358;180,420.00</strong>
+                    <div class="accounts-bottom">
+                        <small>*** *** 4587</small>
+                        <span>Active</span>
+                    </div>
+                </div>
+                <div class="accounts-card">
+                    <div class="accounts-top">
+                        <div class="card-icon transparent-icon">
+                            <i class="fa-solid fa-table-cells"></i>
+                        </div>
+                        <span>SAVINGS</span>
+                    </div>
+                    <p>Savings Account</p>
+                    <strong>&#8358;60,260.00</strong>
+                    <div class="accounts-bottom">
+                        <small>*** *** 7321</small>
+                        <span>Active</span>
+                    </div>
+                </div>
+                <div class="accounts-card">
+                    <div class="accounts-top">
+                        <div class="card-icon expense-icon">
+                            <i class="fa-solid fa-chart-pie"></i>
+                        </div>
+                        <span>DEPOSIT</span>
+                    </div>
+                    <p>Fixed Deposit</p>
+                    <strong>&#8358;10,000.00</strong>
+                    <div class="accounts-bottom">
+                        <small>*** *** 1203</small>
+                        <span>Active</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="accounts-grid">
+            <div class="accounts-details account-card">
+                <h3>Account Details</h3>
+                <div class="atm-card">
+                    <div class="atm-top">
+
+                        <span><i class="fa-solid fa-gem"></i></span>
+
+                        <h3>NexaBank</h3>
+                    </div>
+
+                    <div class="gold-rectangle"></div>
+                    <h2>•••• •••• •••• 4587</h2>
+
+                    <div class="card-red-bottom">
+                        <p>CURRENT ACCOUNT</p>
+                        <div class="red-circle"></div>
+                        <div class="yellow-circle"></div>
+                    </div>
+                </div>
+                <div class="number-details">
+                    <a href="#" class="copy-number">Copy Another Number</a>
+                    <a href="#" class="share-details">Share Details</a>
+                </div>
+            </div>
+
+            <div class="accounts-information account-card">
+                <h2>Current Account Information</h2>
+                <div>
+                    <p>Account Type</p>
+                    <h5>Current Account</h5>
+                </div>
+                <div>
+                    <p>Account Number</p>
+                    <h5>0123456789</h5>
+                </div>
+                <div>
+                    <p>Account Holder</p>
+                    <h5>Personal Account</h5>
+                </div>
+                <div>
+                    <p>Currency</p>
+                    <h5>Nigerian Naira (NGN)</h5>
+                </div>
+                <div>
+                    <p>Account Status</p>
+                    <h5>Active</h5>
+                </div>
+                <div>
+                    <p>Bank Branch</p>
+                    <h5>Main Branch</h5>
+                </div>
+                <div>
+                    <p>Date Opened</p>
+                    <h5>12 January 2023</h5>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

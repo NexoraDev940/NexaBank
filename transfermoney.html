@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaBank - TransferMoney</title>
+    <link rel="stylesheet" href="css/transferstyle.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body class="page-page">
+    <section class="side-bar">
+        <div class="logo">
+            <div class="logo-icon">
+                <span><i class="fa-solid fa-gem"></i></span>
+            </div>
+            <div class="logo-texts">
+                <h3>NexaBank<br><i>BANK SMARTER LIVE BETTER</i></h3>
+            </div>
+        </div>
+        <div class="page-list">
+            <a href="dashboard.html"><i class="fa-regular fa-house"></i> Dashboard</a>
+            <a href="accounts.html"><i class="fa-solid fa-circle-user"></i> Accounts</a>
+            <a href="transactions.html"><i class="fa-solid fa-left-right"></i> Transactions</a>
+            <div class="blue-page">
+                <a href="transfermoney.html"><i class="fa-solid fa-location-arrow"></i> Transfer Money</a>
+            </div>
+            <a href="payments.html"><i class="fa-solid fa-money-bill"></i> Payments</a>
+            <a href="cards.html"><i class="fa-solid fa-credit-card"></i> Cards</a>
+            <a href="loans.html"><i class="fa-solid fa-film"></i> Loans</a>
+            <a href="investments.html"><i class="fa-solid fa-hand-holding-dollar"></i> Investments</a>
+            <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+
+            <div class="last-list">
+                <a href="login.html"> <i class="fa-solid fa-arrow-right-from-bracket"></i> Log Out</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-content">
+
+
+        <header class="top-bar">
+
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" placeholder="Search for transactions, services, and more...">
+            </div>
+
+
+            <div class="top-bar-right">
+
+
+                <button class="notification-btn" aria-label="Notifications">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+
+                <div class="profile">
+                    <div class="profile-avatar">A</div>
+
+                    <div class="profile-info">
+                        <h4>Personal Account</h4>
+                        <p>Account Holder</p>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+
+            </div>
+        </header>
+        <section class="transfer-content">
+            <div class="transfer-heading">
+                <div>
+                    <h1>Transfer Money</h1>
+                    <p>Send money securely to another bank account.</p>
+                </div>
+                <p>Transfer funds in a few simple steps.</p>
+            </div>
+            <div class="transfer-grid">
+                <div class="grid1">
+                    <div class="transfer-tops">
+                        <button class="active">To Other Banks</button>
+                        <button>Between My Accounts</button>
+                        <button>International</button>
+                    </div>
+                    <div class="grid1-head">
+                        <div>
+                            <small>Transfer From</small>
+                            <strong>Current Account •••• 4587</strong>
+                        </div>
+                        <div>
+                            <small>Available Balance</small>
+                            <strong class="bluee">₦180,420.00</strong>
+                        </div>
+                    </div>
+                    <section class="transfer-form">
+                        <form action="">
+                            <label for="">Recipient Bank</label>
+                            <select name="" id="">
+                                <option value="">Select recipient bank</option>
+                                <option value="">Wema Bank</option>
+                                <option value="">Opay</option>
+                                <option value="">Palmpay</option>
+                                <option value="">GT Bank</option>
+                                <option value="">Fidelity Bank</option>
+                                <option value="">Diamond Bank</option>
+                            </select>
+                            <label for="">Account Number</label>
+                            <input type="" name="" id="" placeholder="Enter 10-digit account number">
+                            <label for="">Amount (NGN)</label>
+                            <input type="" name="" id="" placeholder="₦ 0.00">
+                            <label for="">Transfer Description (optional)</label>
+                            <textarea name="" id="" cols="50" rows="5"
+                                placeholder="What's this transfer for?"></textarea>
+                            <div class="grid1-bottom">
+                                <p>Estimated fee</p>
+
+                                <h5>₦10.00</h5>
+                            </div>
+
+                            <div class="bluee-button">
+                                <button>Continue to Review <i class="fa-solid fa-arrow-right"></i></button>
+                            </div>
+                            <p class="last-p">Protected with secure transaction</p>
+                        </form>
+                    </section>
+                </div>
+                <div class="grid2">
+                    <div class="grid2a">
+                        <div class="bb-flex">
+                            <h2>Saved Beneficiaries</h2>
+                            <a href="#">View All</a>
+                        </div>
+                        <div class="bb-flex">
+                            <div class="aa-flex">
+                                <div class="aa">
+                                    <i class="fa-solid fa-a "></i>
+                                </div>
+                                <div>
+                                    <h3>Alex K.<br><small>Access Bank *** 1234</small></h3>
+                                </div>
+                            </div>
+                            <i class="fa-regular fa-star starr"></i>
+                        </div>
+                        <div class="bb-flex">
+                            <div class="aa-flex">
+                                <div class="dd">
+                                    <i class="fa-solid fa-j"></i>
+                                </div>
+                                <div>
+                                    <h3>Demo Recipient<br><small>GTBank **** 5678</small></h3>
+                                </div>
+                            </div>
+                            <i class="fa-regular fa-star starr"></i>
+                        </div>
+                        <div class="bb-flex">
+                            <div class="aa-flex">
+                                <div class="ss">
+                                    <i class="fa-solid fa-s"></i>
+                                </div>
+                                <div>
+                                    <h3>Service Provider<br><small>Zenith Bank **** 9012</small></h3>
+                                </div>
+                            </div>
+                            <i class="fa-regular fa-star starr"></i>
+                        </div>
+                        <div class="bb-flex">
+                            <div class="aa-flex">
+                                <div class="rr">
+                                    <i class="fa-solid fa-b"></i>
+                                </div>
+                                <div>
+                                    <h3>Business Account<br><small>UBA **** 3456</small></h3>
+                                </div>
+                            </div>
+                            <i class="fa-regular fa-star starr"></i>
+                        </div>
+
+                    </div>
+
+                    <div class="grid2b">
+                        <h3>Transfer Tips</h3>
+                        <p>Always verify the recipient's details before sending money. Transfers may be irreversible
+                            once completed.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

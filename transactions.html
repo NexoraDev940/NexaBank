@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaBank - Transactions</title>
+    <link rel="stylesheet" href="css/style2.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body class="page-page">
+    <section class="side-bar">
+        <div class="logo">
+            <div class="logo-icon">
+                <span><i class="fa-solid fa-gem"></i></span>
+            </div>
+            <div class="logo-texts">
+                <h3>NexaBank<br><i>BANK SMARTER LIVE BETTER</i></h3>
+            </div>
+        </div>
+        <div class="page-list">
+            <a href="dashboard.html"><i class="fa-regular fa-house"></i> Dashboard</a>
+            <a href="accounts.html"><i class="fa-solid fa-circle-user"></i> Accounts</a>
+            <div class="blue-page">
+                <a href="transactions.html"><i class="fa-solid fa-left-right"></i> Transactions</a>
+            </div>
+            <a href="transfermoney.html"><i class="fa-solid fa-location-arrow"></i> Transfer Money</a>
+            <a href="payments.html"><i class="fa-solid fa-money-bill"></i> Payments</a>
+            <a href="cards.html"><i class="fa-solid fa-credit-card"></i> Cards</a>
+            <a href="loans.html"><i class="fa-solid fa-film"></i> Loans</a>
+            <a href="investments.html"><i class="fa-solid fa-hand-holding-dollar"></i> Investments</a>
+            <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+
+            <div class="last-list">
+                <a href="login.html"> <i class="fa-solid fa-arrow-right-from-bracket"></i> Log Out</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-content">
+
+
+        <header class="top-bar">
+
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" placeholder="Search for transactions, services, and more...">
+            </div>
+
+
+            <div class="top-bar-right">
+
+
+                <button class="notification-btn" aria-label="Notifications">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+
+                <div class="profile">
+                    <div class="profile-avatar">A</div>
+
+                    <div class="profile-info">
+                        <h4>Personal Account</h4>
+                        <p>Account Holder</p>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+
+            </div>
+        </header>
+
+
+        <section class="transactions-content">
+
+            <div class="transactions-heading">
+                <div>
+                    <h1>Transactions</h1>
+                    <p>Search, filter, and manage your transaction history.</p>
+                </div>
+
+                <button class="download-btn">
+                    <i class="fa-solid fa-download"></i>
+                    Download Statement
+                </button>
+            </div>
+
+            <div class="summary-cards">
+
+                <div class="summary-card">
+                    <div class="summary-top">
+                        <span>Money In</span>
+                        <div class="summary-icon money-in">
+                         <i class="fa-solid fa-arrow-down-long"></i>
+                        </div>
+                    </div>
+                    <h2>₦520,000</h2>
+                    <p>+8.4% this month</p>
+                </div>
+
+                <div class="summary-card">
+                    <div class="summary-top">
+                        <span>Money Out</span>
+                        <div class="summary-icon money-out">
+                           <i class="fa-solid fa-arrow-up"></i>
+                        </div>
+                    </div>
+                    <h2>₦320,000</h2>
+                    <p>+5.2% this month</p>
+                </div>
+
+                <div class="summary-card">
+                    <div class="summary-top">
+                        <span>Total Transactions</span>
+                        <div class="summary-icon total-icon">
+                     <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                        </div>
+                    </div>
+                    <h2>48</h2>
+                    <p>8 shown below</p>
+                </div>
+
+            </div>
+
+            <div class="transaction-panel">
+
+                <div class="transaction-tops">
+                    <button class="active">All Transactions</button>
+                    <button>Income</button>
+                    <button>Expenses</button>
+                    <button>Transfers</button>
+                    <button>Pending</button>
+                </div>
+
+                
+                <div class="transactionss">
+                    <div class="transaction-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="search" placeholder="Search by description or reference...">
+                    </div>
+
+                    <select>
+                        <option>All Categories</option>
+                        <option>Income</option>
+                        <option>Utilities</option>
+                        <option>Shopping</option>
+                        <option>Transfer</option>
+                        <option>Food & Dining</option>
+                        <option>Mobile</option>
+                    </select>
+
+                    <select>
+                        <option>August 2025</option>
+                        <option>July 2025</option>
+                        <option>June 2025</option>
+                    </select>
+
+                    <button class="more-filters">
+                        More Filters
+                        <i class="fa-solid fa-sliders"></i>
+                    </button>
+                </div>
+
+                <div class="transaction-table-wrapper">
+                    <table class="transaction-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Description</th>
+                                <th>Category</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>16 Aug 2025</td>
+                                <td>
+                                    <strong>Salary Credit</strong>
+                                    <small>Reference • 1639****</small>
+                                </td>
+                                <td>Income</td>
+                                <td class="income-amount">+ ₦120,000.00</td>
+                                <td><span class="status completed">Completed</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>15 Aug 2025</td>
+                                <td>
+                                    <strong>Electricity Bill</strong>
+                                    <small>Reference • 1502****</small>
+                                </td>
+                                <td>Utilities</td>
+                                <td class="expense-amount">- ₦8,500.00</td>
+                                <td><span class="status completed">Completed</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>14 Aug 2025</td>
+                                <td>
+                                    <strong>Online Shopping</strong>
+                                    <small>Reference • 1408****</small>
+                                </td>
+                                <td>Shopping</td>
+                                <td class="expense-amount">- ₦12,450.00</td>
+                                <td><span class="status completed">Completed</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>12 Aug 2025</td>
+                                <td>
+                                    <strong>Airtime Purchase</strong>
+                                    <small>Reference • 1209****</small>
+                                </td>
+                                <td>Mobile</td>
+                                <td class="expense-amount">- ₦2,000.00</td>
+                                <td><span class="status completed">Completed</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>10 Aug 2025</td>
+                                <td>
+                                    <strong>Transfer to Savings</strong>
+                                    <small>Reference • 1006****</small>
+                                </td>
+                                <td>Transfer</td>
+                                <td class="expense-amount">- ₦30,000.00</td>
+                                <td><span class="status completed">Completed</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>08 Aug 2025</td>
+                                <td>
+                                    <strong>Restaurant Payment</strong>
+                                    <small>Reference • 0809****</small>
+                                </td>
+                                <td>Food & Dining</td>
+                                <td class="expense-amount">- ₦5,600.00</td>
+                                <td><span class="status completed">Completed</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>06 Aug 2025</td>
+                                <td>
+                                    <strong>Internet Subscription</strong>
+                                    <small>Reference • 0608****</small>
+                                </td>
+                                <td>Utilities</td>
+                                <td class="expense-amount">- ₦6,500.00</td>
+                                <td><span class="status pending">Pending</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>03 Aug 2025</td>
+                                <td>
+                                    <strong>Received Transfer</strong>
+                                    <small>Reference • 0306****</small>
+                                </td>
+                                <td>Income</td>
+                                <td class="income-amount">+ ₦50,000.00</td>
+                                <td><span class="status completed">Completed</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+        </section>
+
+</body>
+
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaBank - Cards</title>
+    <link rel="stylesheet" href="css/cardsstyle.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body class="page-page">
+    <section class="side-bar">
+        <div class="logo">
+            <div class="logo-icon">
+                <span><i class="fa-solid fa-gem"></i></span>
+            </div>
+            <div class="logo-texts">
+                <h3>NexaBank<br><i>BANK SMARTER LIVE BETTER</i></h3>
+            </div>
+        </div>
+        <div class="page-list">
+            <a href="dashboard.html"><i class="fa-regular fa-house"></i> Dashboard</a>
+            <a href="accounts.html"><i class="fa-solid fa-circle-user"></i> Accounts</a>
+            <a href="transactions.html"><i class="fa-solid fa-left-right"></i> Transactions</a>
+
+            <a href="transfermoney.html"><i class="fa-solid fa-location-arrow"></i> Transfer Money</a>
+            <a href="payments.html"><i class="fa-solid fa-money-bill"></i> Payments</a>
+            <div class="blue-page">
+
+                <a href="cards.html"><i class="fa-solid fa-credit-card"></i> Cards</a>
+            </div>
+            <a href="loans.html"><i class="fa-solid fa-film"></i> Loans</a>
+            <a href="investments.html"><i class="fa-solid fa-hand-holding-dollar"></i> Investments</a>
+            <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+
+            <div class="last-list">
+                <a href="login.html"> <i class="fa-solid fa-arrow-right-from-bracket"></i> Log Out</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-content">
+
+
+        <header class="top-bar">
+
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" placeholder="Search for transactions, services, and more...">
+            </div>
+
+
+            <div class="top-bar-right">
+
+
+                <button class="notification-btn" aria-label="Notifications">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+
+                <div class="profile">
+                    <div class="profile-avatar">A</div>
+
+                    <div class="profile-info">
+                        <h4>Personal Account</h4>
+                        <p>Account Holder</p>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+
+            </div>
+        </header>
+
+
+
+
+        <main class="cards-page">
+
+            <div class="cards-heading">
+                <div>
+                    <h1>My Cards</h1>
+                    <p>Manage card details, security controls, and spending limits.</p>
+                </div>
+
+                <button class="request-card-btn">+ Request New Card</button>
+            </div>
+
+            
+            <div class="cards-layout">
+
+                
+                <section class="debit-card-section">
+
+                    <div class="section-heading">
+                        <h3>Your Debit Card</h3>
+                        <span class="active-status">ACTIVE</span>
+                    </div>
+
+                    
+                    <div class="atm-card">
+
+                        <div class="atm-card-top">
+                            <h2><i class="fa-solid fa-gem"></i> NexaBank</h2>
+                            <span>Debit Card</span>
+                        </div>
+
+                        <div class="card-chip"></div>
+
+                        <h2 class="card-number">
+                            •••• •••• •••• 4587
+                        </h2>
+
+                        <div class="atm-card-bottom">
+                            <span>PERSONAL ACCOUNT</span>
+                            <span>EXP 12/28</span>
+                        </div>
+
+                        <div class="mastercard-logo">
+                            <span class="red-circle"></span>
+                            <span class="yellow-circle"></span>
+                        </div>
+
+                    </div>
+
+                    
+                    <div class="card-actions">
+
+                        <details class="show-card-details">
+                            <summary><i class="fa-solid fa-circle"></i> Show Card Details</summary>
+                            <!-- <p>Card ending in 4587</p> -->
+                        </details>
+
+                        <details class="lock-card">
+                            <summary><i class="fa-solid fa-lock"></i> Lock Card</summary>
+                            <!-- <p>Your card can be locked from further use.</p> -->
+                        </details>
+
+                    </div>
+
+                    
+                    <div class="daily-limit">
+
+                        <div class="limit-heading">
+                            <div>
+                                <p>Daily Card Limit</p>
+                                <h2>₦150,000</h2>
+                            </div>
+
+                            <a href="#">Change Limit</a>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="progress"></div>
+                        </div>
+
+                        <small>₦45,500 used today</small>
+
+                    </div>
+
+                </section>
+
+
+                
+                <div class="cards-right-column">
+
+                
+                    <section class="card-controls">
+
+                        <h3>Card Controls</h3>
+
+                        <div class="control-item">
+                            <div>
+                                <h4>Online Payments</h4>
+                                <p>Allow purchases on websites and apps</p>
+                            </div>
+
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+
+                        <div class="control-item">
+                            <div>
+                                <h4>ATM Withdrawals</h4>
+                                <p>Enable cash withdrawals from ATMs</p>
+                            </div>
+
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+
+                        <div class="control-item">
+                            <div>
+                                <h4>International Transactions</h4>
+                                <p>Allow card use outside Nigeria</p>
+                            </div>
+
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+
+                        <div class="control-item">
+                            <div>
+                                <h4>Transaction Notifications</h4>
+                                <p>Get alerts for all card activity</p>
+                            </div>
+
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+
+                    </section>
+
+
+                    
+                    <section class="recent-card-transactions">
+
+                        <div class="transactions-heading">
+                            <h3>Recent Card Transactions</h3>
+                            <a href="#">View All</a>
+                        </div>
+
+                        <table class="card-transactions-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Description</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>14 Aug</td>
+                                    <td>Online Shopping</td>
+                                    <td>- ₦12,450</td>
+                                    <td><span class="completed">Completed</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>08 Aug</td>
+                                    <td>Restaurant</td>
+                                    <td>- ₦5,600</td>
+                                    <td><span class="completed">Completed</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>06 Aug</td>
+                                    <td>Subscription</td>
+                                    <td>- ₦6,500</td>
+                                    <td><span class="completed">Completed</span></td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+
+                    </section>
+
+                </div>
+
+            </div>
+
+        </main>
+    </main>
+</body>
+
+</html>

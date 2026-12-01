@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaBank - loans</title>
+    <link rel="stylesheet" href="css/loanstyle.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body class="page-page">
+    <section class="side-bar">
+        <div class="logo">
+            <div class="logo-icon">
+                <span><i class="fa-solid fa-gem"></i></span>
+            </div>
+            <div class="logo-texts">
+                <h3>NexaBank<br><i>BANK SMARTER LIVE BETTER</i></h3>
+            </div>
+        </div>
+        <div class="page-list">
+            <a href="dashboard.html"><i class="fa-regular fa-house"></i> Dashboard</a>
+            <a href="accounts.html"><i class="fa-solid fa-circle-user"></i> Accounts</a>
+            <a href="transactions.html"><i class="fa-solid fa-left-right"></i> Transactions</a>
+
+            <a href="transfermoney.html"><i class="fa-solid fa-location-arrow"></i> Transfer Money</a>
+
+            <a href="payments.html"><i class="fa-solid fa-money-bill"></i> Payments</a>
+
+            <a href="cards.html"><i class="fa-solid fa-credit-card"></i> Cards</a>
+            <div class="blue-page">
+                <a href="loans.html"><i class="fa-solid fa-film"></i> Loans</a>
+            </div>
+            <a href="investments.html"><i class="fa-solid fa-hand-holding-dollar"></i> Investments</a>
+            <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+
+            <div class="last-list">
+                <a href="login.html"> <i class="fa-solid fa-arrow-right-from-bracket"></i> Log Out</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-content">
+
+
+        <header class="top-bar">
+
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" placeholder="Search for transactions, services, and more...">
+            </div>
+
+
+            <div class="top-bar-right">
+
+
+                <button class="notification-btn" aria-label="Notifications">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+
+                <div class="profile">
+                    <div class="profile-avatar">A</div>
+
+                    <div class="profile-info">
+                        <h4>Personal Account</h4>
+                        <p>Account Holder</p>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+
+            </div>
+        </header>
+        <section class="loan-content">
+            <div class="loan-heading">
+                <div>
+                    <h1>Loan Services</h1>
+                    <p>Flexible financing options to support your next big step.</p>
+                </div>
+
+                <button class="download-btn">
+                    Check Eligibility &rarr;
+                </button>
+            </div>
+
+            <div class="loan-cards">
+                <div class="loan-card">
+                    <div class="cloudd">
+                        <i class="fa-regular fa-cloud cloudd"></i>
+                    </div>
+                    <h2>Personal Loan</h2>
+                    <p>Handle personal expenses with repayment plans that fit your budget.</p>
+                    <h1>Up to &#8358;5M</h1>
+                    <p>Flexible items - Fixed items</p>
+                    <button><a href="#">Apply Now</a></button>
+                </div>
+                <div class="loan-card">
+                    <div class="cloudd purple">
+                        <i class="fa-solid fa-square"></i>
+                    </div>
+                    <h2>Business Loan</h2>
+                    <p>Support your business growth with very accessible funding.</p>
+                    <h1>Up to &#8358;10M</h1>
+                    <p>Competitive rates - Easy payments</p>
+                    <button><a href="#">Apply Now</a></button>
+                </div>
+                <div class="loan-card">
+                    <div class="cloudd houss">
+                        <i class="fa-regular fa-house"></i>
+                    </div>
+                    <h2>Vehicle Loan</h2>
+                    <p>Finance your next vehicle with convenient repayment options.</p>
+                    <h1>Up to &#8358;15M</h1>
+                    <p>Flexible tenure - Fast application</p>
+                    <button><a href="#">Apply Now</a></button>
+                </div>
+            </div>
+
+            <div class="loan-grid">
+                <section class="table-wrapper">
+                    <div class="bill-flex">
+                        <h2>My Loan Applications</h2>
+                        <a href="#">View All</a>
+                    </div>
+
+                    <table class="transactions-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Loan Type</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>12 Aug 2025</td>
+                                <td>Personal Loan</td>
+                                <td>&#8358;2,000,000</td>
+                                <td><span class="pending">Pending</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>08 Jul 2025</td>
+                                <td>Business Loan</td>
+                                <td>&#8358;5,000,000</td>
+                                <td><span class="completed">Approved</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>18 May 2025</td>
+                                <td>Personal Loan</td>
+                                <td>&#8358;750,000</td>
+                                <td><span class="completed">Approved</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+                <div class="grid2">
+                    <h2>Loan Repayment Snapshot</h2>
+                    <div class="grid2-flex">
+                        <div>
+                            <h1><span>Outstanding Balance</span><br>&#8358;420,000</h1>
+                        </div>
+                        <p>Next Payment: 30 Aug</p>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <div class="grid2-flexx">
+                        <strong>65% repaid</strong>
+                        <p>&#8358;780,000 paid of &#8358;1.2M</p>
+                    </div>
+                    <div class="repay">
+                        <button><a href="#">Make Repayment</a></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

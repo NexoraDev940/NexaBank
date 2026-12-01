@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaBank - Investments</title>
+    <link rel="stylesheet" href="css/settingsstyle.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body class="page-page">
+    <section class="side-bar">
+        <div class="logo">
+            <div class="logo-icon">
+                <span><i class="fa-solid fa-gem"></i></span>
+            </div>
+            <div class="logo-texts">
+                <h3>NexaBank<br><i>BANK SMARTER LIVE BETTER</i></h3>
+            </div>
+        </div>
+        <div class="page-list">
+            <a href="dashboard.html"><i class="fa-regular fa-house"></i> Dashboard</a>
+            <a href="accounts.html"><i class="fa-solid fa-circle-user"></i> Accounts</a>
+            <a href="transactions.html"><i class="fa-solid fa-left-right"></i> Transactions</a>
+
+            <a href="transfermoney.html"><i class="fa-solid fa-location-arrow"></i> Transfer Money</a>
+
+            <a href="payments.html"><i class="fa-solid fa-money-bill"></i> Payments</a>
+
+            <a href="cards.html"><i class="fa-solid fa-credit-card"></i> Cards</a>
+            <a href="loans.html"><i class="fa-solid fa-film"></i> Loans</a>
+            <a href="investments.html"><i class="fa-solid fa-hand-holding-dollar"></i> Investments</a>
+            <div class="blue-page">
+
+                <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+            </div>
+            <div class="last-list">
+                <a href="login.html"> <i class="fa-solid fa-arrow-right-from-bracket"></i> Log Out</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-content">
+
+
+        <header class="top-bar">
+
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" placeholder="Search for transactions, services, and more...">
+            </div>
+
+
+            <div class="top-bar-right">
+
+
+                <button class="notification-btn" aria-label="Notifications">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+
+                <div class="profile">
+                    <div class="profile-avatar">A</div>
+
+                    <div class="profile-info">
+                        <h4>Personal Account</h4>
+                        <p>Account Holder</p>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+
+            </div>
+        </header>
+        <main class="settings-page">
+
+        
+            <div class="settings-heading">
+                <div>
+                    <h1>Settings</h1>
+                    <p>Manage your profile, account security, and preferences.</p>
+                </div>
+
+                <span class="account-preferences">Account Preferences</span>
+            </div>
+
+
+            
+            <div class="settings-layout">
+
+                
+                <aside class="settings-navigation">
+
+                    <a href="#" class="settings-nav-item active-setting">
+                        <span><i class="fa-solid fa-circle"></i></span>
+                        Personal Profile
+                    </a>
+
+                    <a href="#" class="settings-nav-item">
+                        <span><i class="fa-solid fa-chess-king"></i></span>
+                        Security & Login
+                    </a>
+
+                    <a href="#" class="settings-nav-item">
+                        <span><i class="fa-solid fa-bell"></i></span>
+                        Notifications
+                    </a>
+
+                    <a href="#" class="settings-nav-item">
+                        <span><i class="fa-solid fa-paint-brush"></i></span>
+                        Appearance
+                    </a>
+
+                    <a href="#" class="settings-nav-item">
+                        <span><i class="fa-solid fa-shield-halved"></i></span>
+                        Privacy & Data
+                    </a>
+
+                    <a href="#" class="settings-nav-item">
+                        <span><i class="fa-solid fa-question-circle"></i></span>
+                        Help & Support
+                    </a>
+
+                </aside>
+
+
+                
+                <section class="settings-content">
+
+                    
+                    <div class="personal-information">
+
+                        <h3>Personal Information</h3>
+
+                
+                        <div class="profile-information">
+
+                            <div class="profile-avatar">
+                                A
+                            </div>
+
+                            <div class="profile-details">
+                                <h4>Account Holder</h4>
+                                <p>Personal banking profile</p>
+                            </div>
+
+                            <button class="update-photo-btn">
+                                Update Photo
+                            </button>
+
+                        </div>
+
+
+                        
+                        <form class="settings-form">
+
+                            <div class="settings-form-grid">
+
+                                <div class="settings-input-group">
+                                    <label for="display-name">Display Name</label>
+                                    <input type="text" id="display-name" placeholder="Account Holder">
+                                </div>
+
+                                <div class="settings-input-group">
+                                    <label for="email-address">Email Address</label>
+                                    <input type="email" id="email-address" placeholder="demo@example.com">
+                                </div>
+
+                                <div class="settings-input-group">
+                                    <label for="phone-number">Phone Number</label>
+                                    <input type="tel" id="phone-number" placeholder="+234 *** *** ****">
+                                </div>
+
+                                <div class="settings-input-group">
+                                    <label for="language">Preferred Language</label>
+
+                                    <select id="language">
+                                        <option>English (Nigeria)</option>
+                                        <option>English (UK)</option>
+                                        <option>English (US)</option>
+                                    </select>
+                                </div>
+
+                            </div>
+
+
+                        
+                            <div class="settings-save-area">
+
+                                <p>Your personal details are securely protected.</p>
+
+                                <button type="submit" class="save-settings-btn">
+                                    Save Changes
+                                </button>
+
+                            </div>
+
+                        </form>
+
+
+                        
+                        <div class="security-preferences">
+
+                            <h3>Security Preferences</h3>
+
+
+                            
+                            <div class="security-setting-item">
+
+                                <div>
+                                    <h4>Two-Factor Authentication</h4>
+                                    <p>Require an extra verification step when signing in</p>
+                                </div>
+
+                                <label class="settings-toggle">
+                                    <input type="checkbox" checked>
+                                    <span class="settings-slider"></span>
+                                </label>
+
+                            </div>
+
+
+                            
+                            <div class="security-setting-item">
+
+                                <div>
+                                    <h4>Biometric Login</h4>
+                                    <p>Use your fingerprint or face on supported devices</p>
+                                </div>
+
+                                <label class="settings-toggle">
+                                    <input type="checkbox" checked>
+                                    <span class="settings-slider"></span>
+                                </label>
+
+                            </div>
+
+
+                    
+                            <div class="security-setting-item">
+
+                                <div>
+                                    <h4>Marketing Notifications</h4>
+                                    <p>Receive product offers and promotions</p>
+                                </div>
+
+                                <label class="settings-toggle">
+                                    <input type="checkbox">
+                                    <span class="settings-slider"></span>
+                                </label>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </main>
+</body>
+
+</html>

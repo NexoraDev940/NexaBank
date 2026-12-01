@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaBank-login</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+    <section class="login">
+        <section class="side">
+            <div class="logo">
+                <div class="logo-icon">
+                    <span><i class="fa-solid fa-gem"></i></span>
+                </div>
+                <div class="logo-texts">
+                    <h3>NexaBank<br><i>BANK SMARTER LIVE BETTER</i></h3>
+                </div>
+            </div>
+
+            <main class="login-main slide-left">
+                <h1>Your money.<br>Your future.<br>One smart bank.</h1>
+                <p>Secure banking convenient payments, and powerful insights - all in one place.</p>
+                <div class="side-button">
+                    <p><i class="fa-solid fa-check"></i> Secure Transfers</p>
+                    <p><i class="fa-solid fa-check"></i> 24/7 Banking</p>
+                </div>
+            </main>
+
+            <footer>
+                &copy; 2025 NexaBank - Demo interface for educational use
+            </footer>
+        </section>
+
+        <section class="login-container">
+            <div class="login-card">
+                <div class="login-icon">
+                    <i class="fa-solid fa-square"></i>
+                </div>
+                <h1>Welcome Back!</h1>
+                <p>Sign in to access your banking dashboard.</p>
+                <form action="dashboard.html" method="GET">
+                    <label for="email">Email or Account Number</label>
+                    <input type="email" name="email" id="email" placeholder="Enter your email or account number"
+                        required>
+                    <label for="password">Password</label>
+                    <input type="password" name="password" id="password" placeholder="Enter your password" required>
+                    <div class="remember-flex">
+                        <div class="remember-me">
+                            <input type="checkbox" name="" id="" style="width: 15px;"><label for="">Remember me</label>
+                        </div>
+                        <a href="#">Forgot Password?</a>
+                    </div>
+                    <div class="btn">
+                        <button type="submit" class="btn-signin-secure">Sign In Securely &rarr;</button>
+                    </div>
+                </form>
+                <div class="priority">
+                    <p>NEW TO NEXABANK?</p>
+                </div>
+                <div class="login-security new-account">
+                    <a href="#">Create New Account</a>
+                </div>
+                <div class="priority">
+                    <p>Your banking security is our priority</p>
+                </div>
+            </div>
+
+        </section>
+    </section>
+</body>
+
+</html>

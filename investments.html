@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaBank - Investments</title>
+    <link rel="stylesheet" href="css/investmentsstyle.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body class="page-page">
+    <section class="side-bar">
+        <div class="logo">
+            <div class="logo-icon">
+                <span><i class="fa-solid fa-gem"></i></span>
+            </div>
+            <div class="logo-texts">
+                <h3>NexaBank<br><i>BANK SMARTER LIVE BETTER</i></h3>
+            </div>
+        </div>
+        <div class="page-list">
+            <a href="dashboard.html"><i class="fa-regular fa-house"></i> Dashboard</a>
+            <a href="accounts.html"><i class="fa-solid fa-circle-user"></i> Accounts</a>
+            <a href="transactions.html"><i class="fa-solid fa-left-right"></i> Transactions</a>
+
+            <a href="transfermoney.html"><i class="fa-solid fa-location-arrow"></i> Transfer Money</a>
+
+            <a href="payments.html"><i class="fa-solid fa-money-bill"></i> Payments</a>
+
+            <a href="cards.html"><i class="fa-solid fa-credit-card"></i> Cards</a>
+            <a href="loans.html"><i class="fa-solid fa-film"></i> Loans</a>
+            <div class="blue-page">
+                <a href="investments.html"><i class="fa-solid fa-hand-holding-dollar"></i> Investments</a>
+            </div>
+            <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+
+            <div class="last-list">
+                <a href="login.html"> <i class="fa-solid fa-arrow-right-from-bracket"></i> Log Out</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-content">
+
+
+        <header class="top-bar">
+
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" placeholder="Search for transactions, services, and more...">
+            </div>
+
+
+            <div class="top-bar-right">
+
+
+                <button class="notification-btn" aria-label="Notifications">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+
+                <div class="profile">
+                    <div class="profile-avatar">A</div>
+
+                    <div class="profile-info">
+                        <h4>Personal Account</h4>
+                        <p>Account Holder</p>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+
+            </div>
+        </header>
+
+
+        <main class="investment-page">
+
+        
+            <div class="investment-heading">
+                <div>
+                    <h1>Investments</h1>
+                    <p>Monitor your portfolio and explore investment opportunities.</p>
+                </div>
+
+                <button class="new-investment-btn">+ New Investment</button>
+            </div>
+
+
+            
+            <section class="investment-summary">
+
+                <div class="summary-card portfolio-value">
+                    <div class="summary-top">
+                        <p>Portfolio Value</p>
+                        <span class="summary-icon"><i class="fa-solid fa-table"></i></span>
+                    </div>
+
+                    <h2>₦580,000</h2>
+                    <small>Across all investments</small>
+                </div>
+
+
+                <div class="summary-card total-returns">
+                    <div class="summary-top">
+                        <p>Total Returns</p>
+                        <span class="summary-icon green-icon">&uarr;</span>
+                    </div>
+
+                    <h2>₦48,600</h2>
+                    <small>&rarr; +9.1% overall growth</small>
+                </div>
+
+
+                <div class="summary-card active-investments">
+                    <div class="summary-top">
+                        <p>Active Investments</p>
+                        <span class="summary-icon dark-icon"><i class="fa-solid fa-chart-pie"></i></span>
+                    </div>
+
+                    <h2>3 Plans</h2>
+                    <small>Diversified portfolio</small>
+                </div>
+
+            </section>
+
+
+            
+            <section class="investment-charts">
+
+                
+                <div class="performance-card">
+
+                    <div class="chart-heading">
+                        <h3>Portfolio Performance</h3>
+
+                        <select>
+                            <option>Last 6 Months</option>
+                            <option>Last 3 Months</option>
+                            <option>Last 12 Months</option>
+                        </select>
+                    </div>
+
+                    <div class="growth-info">
+                        <div>
+                            <p>Investment Growth</p>
+                            <h2>+ ₦48,600</h2>
+                        </div>
+
+                        <span>&uarr; +9.1%</span>
+                    </div>
+
+
+                    
+                    <div class="performance-chart">
+
+                        <svg viewBox="0 0 650 170" preserveAspectRatio="none">
+
+                            <defs>
+                                <linearGradient id="chart-fill" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#1769e8" stop-opacity="0.13" />
+                                    <stop offset="100%" stop-color="#1769e8" stop-opacity="0.02" />
+                                </linearGradient>
+                            </defs>
+
+                            
+                            <line x1="0" y1="30" x2="650" y2="30" />
+                            <line x1="0" y1="75" x2="650" y2="75" />
+                            <line x1="0" y1="120" x2="650" y2="120" />
+
+                
+                            <path d="M0 125
+                           L75 108
+                           L160 118
+                           L245 75
+                           L330 93
+                           L420 52
+                           L510 70
+                           L590 30
+                           L650 34
+                           L650 155
+                           L0 155 Z" fill="url(#chart-fill)" stroke="none" />
+
+                        
+                            <polyline points="0,125 75,108 160,118 245,75 330,93 420,52 510,70 590,30 650,34"
+                                fill="none" stroke="#1769e8" stroke-width="3.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+
+                        </svg>
+
+                        <div class="chart-months">
+                            <span>MAR</span>
+                            <span>APR</span>
+                            <span>MAY</span>
+                            <span>JUN</span>
+                            <span>JUL</span>
+                            <span>AUG</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+    
+                <div class="your-portfolio-card">
+
+                    <div class="chart-heading">
+                        <h3>Your Portfolio</h3>
+                        <a href="#">Asset Allocation</a>
+                    </div>
+
+                    <div class="portfolio-content">
+
+                        
+                        <div class="donut-chart">
+                            <div class="donut-inner">
+                                <h3>₦580k</h3>
+                                <p>Invested</p>
+                            </div>
+                        </div>
+
+
+                        
+                        <div class="portfolio-legend">
+
+                            <div class="legend-item">
+                                <span class="legend-dot fixed-dot"></span>
+                                <p>Fixed Deposits</p>
+                                <strong>52%</strong>
+                            </div>
+
+                            <div class="legend-item">
+                                <span class="legend-dot mutual-dot"></span>
+                                <p>Mutual Funds</p>
+                                <strong>31%</strong>
+                            </div>
+
+                            <div class="legend-item">
+                                <span class="legend-dot treasury-dot"></span>
+                                <p>Treasury Bills</p>
+                                <strong>17%</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            
+            <section class="investment-options">
+
+
+            
+                <div class="investment-option-card">
+
+                    <div class="option-top">
+                        <span class="option-icon fixed-icon"><i class="fa-solid fa-chart-pie"></i></span>
+                        <span class="risk-badge low-risk">Low risk</span>
+                    </div>
+
+                    <h3>Fixed Deposit</h3>
+                    <h2>Up to 15% p.a.</h2>
+
+                    <div class="option-bottom">
+                        <p>Explore this plan</p>
+                        <a href="#">Invest Now &rarr;</a>
+                    </div>
+
+                </div>
+
+
+                
+                <div class="investment-option-card">
+
+                    <div class="option-top">
+                        <span class="option-icon mutual-icon"><i class="fa-solid fa-table-cells"></i></span>
+                        <span class="risk-badge balanced-risk">Balanced risk</span>
+                    </div>
+
+                    <h3>Mutual Funds</h3>
+                    <h2>Up to 20% p.a.</h2>
+
+                    <div class="option-bottom">
+                        <p>Explore this plan</p>
+                        <a href="#">Invest Now &rarr;</a>
+                    </div>
+
+                </div>
+
+
+                
+                <div class="investment-option-card">
+
+                    <div class="option-top">
+                        <span class="option-icon treasury-icon"><i class="fa-solid fa-table-list"></i></span>
+                        <span class="risk-badge government-risk">
+                            Government-backed
+                        </span>
+                    </div>
+
+                    <h3>Treasury Bills</h3>
+                    <h2>Up to 18% p.a.</h2>
+
+                    <div class="option-bottom">
+                        <p>Explore this plan</p>
+                        <a href="#">Invest Now →</a>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+    </main>
+</body>
+
+</html>

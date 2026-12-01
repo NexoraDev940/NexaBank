@@ -1,0 +1,787 @@
+* {
+    border: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: whitesmoke;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 13px;
+    margin: 0 !important;
+}
+
+.logo {
+    display: flex;
+    gap: 10px;
+}
+
+.logo-icon {
+    background-color: whitesmoke;
+    color: blue;
+    height: 42px;
+    width: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    margin-top: 20px;
+    line-height: 1.7;
+}
+
+.logo-texts {
+    padding-top: 5px;
+}
+
+.logo-texts h3 i {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    color: lightgray;
+}
+
+.page-page {
+    display: flex;
+}
+
+.side-bar {
+    background: linear-gradient(180deg, #0A3164 0%, #071B38 100%);
+    min-height: 100vh;
+    height: auto;
+    color: white;
+    width: 260px;
+    min-width: 260px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 20px 20px;
+    box-sizing: border-box;
+    align-self: stretch;
+}
+
+.page-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.page-list a {
+    text-decoration: none;
+    color: white;
+    transition: transform 0.5s ease;
+}
+
+.page-list a:hover {
+    transform: translateX(5px);
+}
+
+.blue-page {
+    background-color: blue;
+    height: 42px;
+    width: 100%;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    margin-left: -10px;
+    padding-left: 10px;
+}
+
+.last-list {
+    padding-top: 90px;
+}
+
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    min-height: 100vh;
+    background-color: whitesmoke;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.top-bar {
+    height: 85px;
+    padding: 0 30px;
+    background-color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    border-bottom: 1px solid #edf0f5;
+}
+
+.search-box {
+    width: 450px;
+    max-width: 55%;
+    height: 43px;
+    padding: 0 16px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    background-color: #f3f6fb;
+    border-radius: 10px;
+}
+
+.search-box i {
+    color: #9aa5b5;
+    font-size: 14px;
+}
+
+.search-box input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+
+    font-size: 13px;
+    color: #17243b;
+}
+
+.search-box input::placeholder {
+    color: #9aa5b5;
+}
+
+.top-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.notification-btn {
+    position: relative;
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    background: transparent;
+    color: #34445c;
+
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.notification-dot {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+
+    width: 8px;
+    height: 8px;
+    background-color: #ef4444;
+    border-radius: 50%;
+}
+
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.profile-avatar {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1768df, #073c91);
+    color: white;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.profile-info h4 {
+    font-size: 13px;
+    color: #17243b;
+    margin-bottom: 4px;
+}
+
+.profile-info p {
+    font-size: 11px;
+    color: #8b96a8;
+}
+
+.profile i {
+    font-size: 10px;
+    color: #8994a5;
+    margin-left: 8px;
+}
+
+.transfer-content {
+    padding: 25px 30px 30px;
+    min-width: 0;
+}
+
+.transfer-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.transfer-heading h1 {
+    margin-bottom: 8px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #17243b;
+}
+
+.transfer-heading p {
+    margin: 0;
+    color: #8994a5;
+    font-size: 13px;
+}
+
+.transfer-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+    gap: 18px;
+}
+
+.grid1 {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 15px 45px rgba(25, 48, 85, 0.08);
+}
+
+.transfer-tops {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid #e8edf4;
+    margin-bottom: 20px;
+}
+
+.transfer-tops button {
+    background: transparent;
+    color: #758196;
+    padding: 0 16px 14px;
+    border-bottom: 3px solid transparent;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.transfer-tops button.active {
+    color: #1768c5;
+    border-bottom: 3px solid #1768df;
+    font-weight: 700;
+}
+
+.grid1-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: whitesmoke;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.grid1-head small,
+.grid1-head strong {
+    display: block;
+}
+
+.grid1-head small {
+    color: gray;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.grid1-head strong {
+    font-size: 14px;
+    letter-spacing: 0.05em;
+}
+
+.bluee {
+    color: blue;
+}
+
+.grid1-head div:last-child {
+    text-align: right;
+}
+
+label,
+select,
+input,
+textarea {
+    display: block;
+
+}
+select{
+    color: gray;
+}
+select,
+input,
+textarea {
+    width: 100%;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    outline: none;
+}
+
+select,
+input {
+    height: 40px;
+}
+
+select,
+input,
+textarea {
+    margin-bottom: 10px;
+}
+
+label {
+    padding-bottom: 5px;
+}
+
+input,
+textarea {
+    padding-left: 10px;
+}
+
+form select:focus,
+form input:focus,
+form textarea:focus {
+    border: 1px solid blue;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+label {
+    font-weight: 500;
+}
+
+textarea {
+    padding-top: 10px;
+}
+
+textarea::placeholder {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.grid1-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bluee-button {
+    background-color: blue;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    text-align: center;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.bluee-button button {
+    color: white;
+    background-color: transparent;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+form p {
+    color: gray;
+    font-size: 11px;
+}
+
+.last-p {
+    text-align: center;
+}
+
+.bluee-button:hover {
+    background-color: darkblue;
+    transform: translateY(-3px);
+}
+
+.grid2a {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    padding-bottom: 70px;
+    margin-bottom: 20px;
+    box-shadow: 0 15px 45px rgba(25, 48, 85, 0.08);
+}
+
+.bb-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid whitesmoke;
+}
+
+.bb-flex h2 {
+    font-size: 18px;
+}
+
+.bb-flex a {
+    text-decoration: none;
+    color: blue;
+    font-size: 14px;
+    font-weight: 500;
+
+}
+
+.aa-flex {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.aa {
+    background-color: lightblue;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dd {
+    background-color: lightgreen;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ss {
+    background-color: pink;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rr {
+    background-color: lightpink;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.aa-flex small {
+
+    font-size: 10px;
+    font-weight: 300;
+    color: gray;
+}
+
+.starr {
+    color: rgb(219, 193, 45);
+}
+
+.bb-flex:last-child,
+.bb-flex:first-child {
+    border-bottom: none;
+}
+
+.grid2b {
+    background-color: rgb(224, 240, 245);
+    padding: 20px;
+    padding-top: 10px;
+    border-radius: 10px;
+    padding-bottom: 70px;
+    box-shadow: 0 15px 45px rgba(25, 48, 85, 0.08);
+}
+
+.grid2b p {
+    color: gray;
+    word-spacing: 2px;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 1.3;
+}
+
+
+
+/* ============================= */
+/* TABLET RESPONSIVENESS */
+/* ============================= */
+
+@media screen and (max-width: 1024px) {
+
+    .side-bar {
+        width: 220px;
+        min-width: 220px;
+        padding: 20px 15px;
+    }
+
+    .transfer-content {
+        padding: 20px;
+    }
+
+    .transfer-grid {
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .grid1,
+    .grid2a,
+    .grid2b {
+        padding: 15px;
+    }
+
+    .transfer-tops {
+        gap: 3px;
+    }
+
+    .transfer-tops button {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+}
+
+
+/* ============================= */
+/* SMALL TABLETS */
+/* ============================= */
+
+@media screen and (max-width: 768px) {
+
+    .page-page {
+        flex-direction: column;
+    }
+
+    .side-bar {
+        width: 100%;
+        min-width: 100%;
+        min-height: auto;
+        height: auto;
+        padding: 12px 15px;
+        gap: 15px;
+    }
+
+    .logo {
+        align-items: center;
+    }
+
+    .logo-icon {
+        margin-top: 0;
+    }
+
+    .logo-texts {
+        padding-top: 0;
+    }
+
+    .page-list {
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+        overflow-x: auto;
+        padding-bottom: 5px;
+    }
+
+    .page-list a {
+        white-space: nowrap;
+        padding: 10px;
+        flex-shrink: 0;
+    }
+
+    .blue-page {
+        width: auto;
+        min-width: fit-content;
+        height: auto;
+        margin-left: 0;
+        padding: 0;
+        flex-shrink: 0;
+    }
+
+    .last-list {
+        padding-top: 0;
+    }
+
+    .main-content {
+        width: 100%;
+    }
+
+    .top-bar {
+        padding: 12px 20px;
+        height: auto;
+        min-height: 75px;
+    }
+
+    .search-box {
+        max-width: 60%;
+    }
+
+    .transfer-content {
+        padding: 20px;
+    }
+
+    .transfer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .grid2a {
+        padding-bottom: 20px;
+    }
+
+    .grid2b {
+        padding-bottom: 25px;
+    }
+}
+
+
+/* ============================= */
+/* MOBILE RESPONSIVENESS */
+/* ============================= */
+
+@media screen and (max-width: 600px) {
+
+    .top-bar {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .search-box {
+        width: 100%;
+        max-width: 100%;
+        order: 2;
+    }
+
+    .top-bar-right {
+        width: 100%;
+        justify-content: flex-end;
+        order: 1;
+    }
+
+    .transfer-content {
+        padding: 15px;
+    }
+
+    .transfer-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .transfer-heading h1 {
+        font-size: 23px;
+    }
+
+    .transfer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .grid1 {
+        padding: 15px;
+    }
+
+    .transfer-tops {
+        overflow-x: auto;
+        gap: 5px;
+    }
+
+    .transfer-tops button {
+        flex-shrink: 0;
+        padding: 0 10px 12px;
+        font-size: 11px;
+    }
+
+    .grid1-head {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .grid1-head strong {
+        font-size: 12px;
+    }
+
+    .grid1-head small {
+        font-size: 9px;
+    }
+
+    .transfer-form textarea {
+        width: 100%;
+    }
+
+    .grid2a {
+        padding: 15px;
+        padding-bottom: 20px;
+    }
+
+    .grid2b {
+        padding: 15px;
+        padding-bottom: 25px;
+    }
+
+    .profile-info {
+        display: none;
+    }
+
+    .profile {
+        gap: 5px;
+    }
+}
+
+
+/* ============================= */
+/* VERY SMALL PHONES */
+/* ============================= */
+
+@media screen and (max-width: 380px) {
+
+    .side-bar {
+        padding: 10px;
+    }
+
+    .logo-texts h3 {
+        font-size: 14px;
+    }
+
+    .logo-texts h3 i {
+        font-size: 9px;
+    }
+
+    .transfer-content {
+        padding: 10px;
+    }
+
+    .grid1 {
+        padding: 10px;
+    }
+
+    .grid1-head {
+        flex-wrap: wrap;
+    }
+
+    .grid1-head div:last-child {
+        text-align: left;
+    }
+
+    .bb-flex h2 {
+        font-size: 15px;
+    }
+
+    .aa-flex {
+        gap: 7px;
+    }
+}

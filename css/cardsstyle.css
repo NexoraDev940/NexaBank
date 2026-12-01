@@ -1,0 +1,1011 @@
+* {
+    border: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: whitesmoke;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 13px;
+    margin: 0 !important;
+}
+
+.logo {
+    display: flex;
+    gap: 10px;
+}
+
+.logo-icon {
+    background-color: whitesmoke;
+    color: blue;
+    height: 42px;
+    width: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    margin-top: 20px;
+    line-height: 1.7;
+}
+
+.logo-texts {
+    padding-top: 5px;
+}
+
+.logo-texts h3 i {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    color: lightgray;
+}
+
+.page-page {
+    display: flex;
+}
+
+.side-bar {
+    background: linear-gradient(180deg, #0A3164 0%, #071B38 100%);
+    min-height: 100vh;
+    height: auto;
+    color: white;
+    width: 260px;
+    min-width: 260px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 20px 20px;
+    box-sizing: border-box;
+    align-self: stretch;
+}
+
+.page-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.page-list a {
+    text-decoration: none;
+    color: white;
+    transition: transform 0.5s ease;
+}
+
+.page-list a:hover {
+    transform: translateX(5px);
+}
+
+.blue-page {
+    background-color: blue;
+    height: 42px;
+    width: 100%;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    margin-left: -10px;
+    padding-left: 10px;
+}
+
+.last-list {
+    padding-top: 90px;
+}
+
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    min-height: 100vh;
+    background-color: whitesmoke;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.top-bar {
+    height: 85px;
+    padding: 0 30px;
+    background-color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    border-bottom: 1px solid #edf0f5;
+}
+
+.search-box {
+    width: 450px;
+    max-width: 55%;
+    height: 43px;
+    padding: 0 16px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    background-color: #f3f6fb;
+    border-radius: 10px;
+}
+
+.search-box i {
+    color: #9aa5b5;
+    font-size: 14px;
+}
+
+.search-box input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+
+    font-size: 13px;
+    color: #17243b;
+}
+
+.search-box input::placeholder {
+    color: #9aa5b5;
+}
+
+.top-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.notification-btn {
+    position: relative;
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    background: transparent;
+    color: #34445c;
+
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.notification-dot {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+
+    width: 8px;
+    height: 8px;
+    background-color: #ef4444;
+    border-radius: 50%;
+}
+
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.profile-avatar {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1768df, #073c91);
+    color: white;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.profile-info h4 {
+    font-size: 13px;
+    color: #17243b;
+    margin-bottom: 4px;
+}
+
+.profile-info p {
+    font-size: 11px;
+    color: #8b96a8;
+}
+
+.profile i {
+    font-size: 10px;
+    color: #8994a5;
+    margin-left: 8px;
+}
+
+
+
+.cards-page {
+    width: 100%;
+
+    padding: 25px 30px;
+    box-sizing: border-box;
+    background: #f3f6fc;
+
+    color: #17243b;
+}
+
+
+.cards-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.cards-heading h1 {
+    font-size: 27px;
+    margin: 0 0 7px;
+    color: #15233e;
+}
+
+.cards-heading p {
+    font-size: 13px;
+    color: #8b96a9;
+    margin: 0;
+}
+
+.request-card-btn {
+    background: #0866e9;
+    color: white;
+    border: none;
+    padding: 12px 19px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+
+.cards-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.16fr;
+    gap: 18px;
+    align-items: start;
+}
+
+
+.debit-card-section,
+.card-controls,
+.recent-card-transactions {
+    background: white;
+    border-radius: 17px;
+    padding: 21px;
+    box-shadow: 0 3px 15px rgba(20, 45, 85, 0.04);
+}
+
+.debit-card-section {
+    min-height: 590px;
+    box-sizing: border-box;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 19px;
+}
+
+.section-heading h3,
+.card-controls h3,
+.transactions-heading h3 {
+    font-size: 17px;
+    margin: 0;
+    color: #17243b;
+}
+
+.active-status {
+    background: #eaf3ff;
+    color: #3475c8;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+
+
+.atm-card {
+
+    background-image: linear-gradient(rgba(0, 0, 19, 0.22)), url(../2cf5b5e54df72bd742521d93af18d4f285bd92796f82fb671ddec2427dcfed7d.png);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    background-repeat: no-repeat;
+    height: 190px;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    padding-top: 5px;
+    padding-bottom: 15px;
+    color: white;
+    position: relative;
+}
+
+
+
+.atm-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.atm-card-top h2 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.atm-card-top span {
+    font-size: 11px;
+}
+
+.card-chip {
+    width: 42px;
+    height: 30px;
+    border-radius: 7px;
+    background: linear-gradient(135deg, #ffe49b, #d89b28);
+    margin-top: 38px;
+
+}
+
+.card-number {
+    font-size: 22px;
+    letter-spacing: 3px;
+    margin: 14px 0 18px;
+    position: relative;
+}
+
+.atm-card-bottom {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: bold;
+    position: relative;
+    z-index: 1;
+
+}
+
+.mastercard-logo {
+    position: absolute;
+    bottom: 35px;
+    right: 27px;
+    display: flex;
+    /* z-index: 2; */
+}
+
+.red-circle,
+.yellow-circle {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+}
+
+.red-circle {
+    background: #f04444;
+}
+
+.yellow-circle {
+    background: #ffbd22;
+    margin-left: -12px;
+}
+
+
+.card-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 19px 0;
+}
+
+.card-actions details {
+    min-width: 0;
+}
+
+.card-actions summary {
+    list-style: none;
+    text-align: center;
+    padding: 12px 5px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #edf3ff;
+    color: #2365b9;
+}
+
+.card-actions summary::-webkit-details-marker {
+    display: none;
+}
+
+.card-actions .lock-card summary {
+    border: 1px solid #d8e1ef;
+    background: white;
+}
+
+.card-actions details p {
+    font-size: 11px;
+    color: #758196;
+    line-height: 1.5;
+}
+
+
+.daily-limit {
+    margin-top: 22px;
+}
+
+.limit-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 17px;
+}
+
+.limit-heading p {
+    font-size: 11px;
+    color: #8994a6;
+    margin: 0 0 5px;
+}
+
+.limit-heading h2 {
+    font-size: 19px;
+    margin: 0;
+    color: #17243b;
+}
+
+.limit-heading a {
+    color: #3775c4;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    border-radius: 20px;
+    background: #e6edf7;
+    overflow: hidden;
+}
+
+.progress {
+    width: 30.3%;
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #0866e9, #14a4e8);
+}
+
+.daily-limit small {
+    display: block;
+    margin-top: 8px;
+    color: #a0a9b8;
+    font-size: 10px;
+}
+
+
+.cards-right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+
+
+.card-controls {
+    padding: 21px;
+}
+
+.card-controls h3 {
+    margin-bottom: 18px;
+}
+
+.control-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17px 0;
+    border-bottom: 1px solid #edf0f5;
+    gap: 12px;
+}
+
+.control-item:last-child {
+    border-bottom: none;
+    padding-bottom: 12px;
+}
+
+.control-item h4 {
+    font-size: 12px;
+    margin: 0 0 7px;
+    color: #27344b;
+}
+
+.control-item p {
+    font-size: 11px;
+    margin: 0;
+    color: #9ba5b4;
+}
+
+
+.toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 41px;
+    height: 22px;
+    flex-shrink: 0;
+}
+
+/* .toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+} */
+
+.toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background: #d6dce7;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.toggle-slider::before {
+    content: "";
+    position: absolute;
+    height: 16px;
+    width: 16px;
+    left: 3px;
+    bottom: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.toggle-switch input:checked+.toggle-slider {
+    background: #0866e9;
+}
+
+.toggle-switch input:checked+.toggle-slider::before {
+    transform: translateX(19px);
+}
+
+
+
+.recent-card-transactions {
+    padding: 21px;
+}
+
+.transactions-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 17px;
+}
+
+.transactions-heading a {
+    color: #3674c3;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.card-transactions-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.card-transactions-table th {
+    background: #f3f6fb;
+    color: #8490a3;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 13px 10px;
+}
+
+.card-transactions-table th:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+.card-transactions-table th:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+.card-transactions-table td {
+    padding: 17px 10px;
+    border-bottom: 1px solid #f0f1f4;
+    font-size: 11px;
+    color: #344157;
+    white-space: nowrap;
+}
+
+.card-transactions-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.completed {
+    background: #e4f7ef;
+    color: #389c78;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+
+
+
+
+/* RESPONSIVE DESIGN */
+
+/* Tablets and smaller laptops */
+@media screen and (max-width: 1024px) {
+
+    .side-bar {
+        width: 220px;
+        min-width: 220px;
+        padding: 20px 15px;
+    }
+
+    .cards-page {
+        padding: 22px 20px;
+    }
+
+    .cards-layout {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .debit-card-section {
+        min-height: auto;
+    }
+
+    .atm-card {
+        height: 175px;
+    }
+
+    .card-number {
+        font-size: 18px;
+        letter-spacing: 2px;
+    }
+
+    .card-transactions-table th,
+    .card-transactions-table td {
+        padding: 12px 6px;
+        font-size: 10px;
+    }
+
+    .card-controls,
+    .recent-card-transactions,
+    .debit-card-section {
+        padding: 16px;
+    }
+
+    .control-item p {
+        font-size: 10px;
+    }
+}
+
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+
+    .page-page {
+        flex-direction: column;
+    }
+
+    .side-bar {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+        height: auto;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .logo {
+        align-items: center;
+    }
+
+    .side-bar .logo {
+        margin-bottom: 5px;
+    }
+
+    .page-list {
+        flex-direction: row;
+        gap: 20px;
+        overflow-x: auto;
+        padding: 5px 0 12px;
+        align-items: center;
+        scrollbar-width: thin;
+    }
+
+    .blue-page {
+        width: auto;
+        min-width: max-content;
+        height: 38px;
+        margin-left: 0;
+        padding: 0 12px;
+    }
+
+    .page-list a {
+        /* font-size: 12px;
+        padding: 8px;
+        display: flex;
+        align-items: center;
+        gap: 5px; */
+        white-space: nowrap;
+        font-size: 12px;
+    }
+
+    .last-list {
+        padding-top: 0;
+    }
+
+    .main-content {
+        width: 100%;
+    }
+
+    .top-bar {
+        padding: 0 20px;
+        gap: 12px;
+    }
+
+    .search-box {
+        width: 55%;
+        max-width: none;
+    }
+
+    .top-bar-right {
+        gap: 12px;
+    }
+
+    .cards-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .debit-card-section {
+        min-height: auto;
+    }
+
+    .cards-right-column {
+        gap: 15px;
+    }
+
+    .atm-card {
+        max-width: 450px;
+    }
+
+    .card-transactions-table {
+        min-width: 450px;
+    }
+
+    .recent-card-transactions {
+        overflow-x: auto;
+    }
+}
+
+
+/* Mobile phones */
+@media screen and (max-width: 480px) {
+
+    .side-bar {
+        padding: 12px;
+    }
+
+    .page-list {
+        gap: 18px;
+    }
+
+    .page-list a {
+        font-size: 11px;
+    }
+
+    .blue-page {
+        height: auto;
+    }
+
+    .top-bar {
+        height: auto;
+        min-height: 75px;
+        padding: 12px;
+        flex-wrap: wrap;
+    }
+
+    .search-box {
+        width: 100%;
+        max-width: 100%;
+        height: 38px;
+        order: 2;
+    }
+
+    .top-bar-right {
+        width: 100%;
+        justify-content: space-between;
+        order: 1;
+    }
+
+    .profile-avatar {
+        width: 34px;
+        height: 34px;
+    }
+
+    .cards-page {
+        padding: 18px 12px;
+    }
+
+    .cards-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .cards-heading h1 {
+        font-size: 23px;
+    }
+
+    .cards-heading p {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .request-card-btn {
+        width: 100%;
+        padding: 13px;
+    }
+
+    .debit-card-section,
+    .card-controls,
+    .recent-card-transactions {
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    .section-heading h3,
+    .card-controls h3,
+    .transactions-heading h3 {
+        font-size: 15px;
+    }
+
+    .atm-card {
+        height: 170px;
+        padding: 12px;
+    }
+
+    .atm-card-top h2 {
+        font-size: 17px;
+    }
+
+    .card-chip {
+        width: 36px;
+        height: 26px;
+        margin-top: 30px;
+    }
+
+    .card-number {
+        font-size: 16px;
+        letter-spacing: 2px;
+        margin: 12px 0;
+    }
+
+    .atm-card-bottom {
+        font-size: 8px;
+    }
+
+    .mastercard-logo {
+        right: 18px;
+        bottom: 30px;
+    }
+
+    .red-circle,
+    .yellow-circle {
+        width: 23px;
+        height: 23px;
+    }
+
+    .card-actions {
+        gap: 8px;
+    }
+
+    .card-actions summary {
+        font-size: 10px;
+        padding: 12px 3px;
+    }
+
+    .limit-heading h2 {
+        font-size: 17px;
+    }
+
+    .control-item {
+        padding: 14px 0;
+    }
+
+    .control-item h4 {
+        font-size: 11px;
+    }
+
+    .control-item p {
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+    .toggle-switch {
+        width: 38px;
+        height: 21px;
+    }
+
+    .toggle-slider::before {
+        width: 15px;
+        height: 15px;
+    }
+
+    .toggle-switch input:checked+.toggle-slider::before {
+        transform: translateX(17px);
+    }
+
+    .transactions-heading {
+        gap: 10px;
+    }
+
+    .transactions-heading h3 {
+        font-size: 13px;
+    }
+
+    .card-transactions-table {
+        min-width: 430px;
+    }
+
+    .card-transactions-table th,
+    .card-transactions-table td {
+        padding: 12px 8px;
+        font-size: 10px;
+    }
+}
+
+
+/* Very small phones */
+@media screen and (max-width: 350px) {
+
+    .page-list {
+        gap: 8px;
+    }
+
+    .page-list a {
+        font-size: 10px;
+    }
+
+    .cards-page {
+        padding: 15px 8px;
+    }
+
+    .atm-card {
+        height: 155px;
+    }
+
+    .card-number {
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    .atm-card-top h2 {
+        font-size: 15px;
+    }
+
+    .card-actions summary {
+        font-size: 9px;
+    }
+
+    .profile-info h4 {
+        font-size: 11px;
+    }
+}
